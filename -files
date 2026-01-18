@@ -1,0 +1,13 @@
+[33mcommit 0a05b687f28d1781a6deaae4f82e88ad85970952[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: oldsoldat1 <oldsoldat1@gmail.com>
+Date:   Sun Jan 18 22:07:34 2026 +0600
+
+    first commit
+
+.gitignore
+.idea/.gitignore
+.idea/encodings.xml
+.idea/misc.xml
+.idea/vcs.xml
+pom.xml
+src/main/webapp/WEB-INF/web.xml
